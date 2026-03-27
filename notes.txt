@@ -1,0 +1,31 @@
+API END POINTS :
+---------------
+   1.http://localhost:5000/api/register
+   ->post HTTP METHOD
+   ->BODY   name:"3sha",
+            email:"3sha@gamil.com",
+            phone:9071107725,
+            gender:"Female",
+            address:"kolar",
+            profilePic:"url",
+            password:"XENONRK"
+   2.http://localhost:5000/api/get
+   3.http://localhost:5000/api/login
+   ->BODY
+                         password:"XENONRK"
+
+
+  Product Model:
+  1.productName
+  2.cost
+  3.description
+  4.categories
+  5.ratings
+  6.ImageSrc    
+
+
+    1. http://localhost:5000/api/add-product        ->post HTTP METHOD 
+    2. http://localhost:5000/api/get-allproducts    ->get HTTP METHOD 
+    3. http://localhost:5000/api/getproduct/id      ->get HTTP METHOD  
+    4. http://localhost:5000/api/delete-product/id  ->delete HTTP METHOD 
+    5. http://localhost:5000/api/update-product/id  ->put HTTP METHOD                 
